@@ -1,0 +1,684 @@
+﻿++Solution 'happinesCafe' ‎(1 of 1 project)
+i:{00000000-0000-0000-0000-000000000000}:happinesCafe.sln
+++happinesCafe
+i:{00000000-0000-0000-0000-000000000000}:happinesCafe
+++Connected Services 
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:>1475
+++Dependencies
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:>1474
+++Properties
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\properties\
+++wwwroot
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\
+++bootstrab
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\bootstrab\
+++css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\css\
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\
+++admin.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\css\admin.css
+++CartPage.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\css\cartpage.css
+++checkout.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\css\checkout.css
+++css.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\css\css.css
+++ErrorPage.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\css\errorpage.css
+++header.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\css\header.css
+++main.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\css\main.css
+++Menu.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\css\menu.css
+++Product Details.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\css\product details.css
+++productmangment.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\css\productmangment.css
+++profile.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\css\profile.css
+++sginin.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\css\sginin.css
+++site.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\css\site.css
+++fonts
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\fonts\
+++imges
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\
+++js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\js\
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\js\
+++Admin.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\js\admin.js
+++CartPage.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\js\cartpage.js
+++Favorit.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\js\favorit.js
+++main.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\js\main.js
+++price.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\js\price.js
+++scrollreveal.min.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\js\scrollreveal.min.js
+++site.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\js\site.js
+++lib
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\
+++favicon.ico
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\favicon.ico
+++Controllers
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\controllers\
+++BuyingController.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\controllers\buyingcontroller.cs
+++ControlPanelController.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\controllers\controlpanelcontroller.cs
+++HomeController.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\controllers\homecontroller.cs
+++OrderMangementController.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\controllers\ordermangementcontroller.cs
+++ProductMangementController.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\controllers\productmangementcontroller.cs
+++ProductsController.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\controllers\productscontroller.cs
+++ProfileController.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\controllers\profilecontroller.cs
+++SignInUpController.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\controllers\signinupcontroller.cs
+++DATA
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\data\
+++CaffeeSystemContext.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\data\caffeesystemcontext.cs
+++Models
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\
+++Admin
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\admin\
+++Basket.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\basket.cs
+++BasketProductAddOn.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\basketproductaddon.cs
+++Category.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\category.cs
+++EditProfileViewModel.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\editprofileviewmodel.cs
+++ErrorViewModel.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\errorviewmodel.cs
+++Favorite.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\favorite.cs
+++Order.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\order.cs
+++OrderItem.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\orderitem.cs
+++OrderItemsProductAddOn.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\orderitemsproductaddon.cs
+++OrderState.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\orderstate.cs
+++Product.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\product.cs
+++ProductAddOn.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\productaddon.cs
+++ProductAddOnsTyp.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\productaddonstyp.cs
+++ProductsSize.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\productssize.cs
+++ProductViewModel.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\productviewmodel.cs
+++Review.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\review.cs
+++ReviewViewModel.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\reviewviewmodel.cs
+++Role.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\role.cs
+++Size.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\size.cs
+++User.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\user.cs
+++UserStatus.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\userstatus.cs
+++Services
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\services\
+++Views
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\
+++Buying
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\buying\
+++ControlPanel
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\controlpanel\
+++Index.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\controlpanel\index.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\home\index.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\ordermangement\index.cshtml
+++Home
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\home\
+++OrderMangement
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\ordermangement\
+++ProductMangement
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\productmangement\
+++Products
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\products\
+++Favorit.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\products\favorit.cshtml
+++Menu.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\products\menu.cshtml
+++Products.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\products\products.cshtml
+++Profile
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\profile\
+++Shared
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\shared\
+++SignInUp
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\signinup\
+++ForgetPassword.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\signinup\forgetpassword.cshtml
+++ResetPassword.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\signinup\resetpassword.cshtml
+++SignIn.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\signinup\signin.cshtml
+++SignUp.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\signinup\signup.cshtml
+++Verify.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\signinup\verify.cshtml
+++Welcome.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\signinup\welcome.cshtml
+++_ViewImports.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\_viewimports.cshtml
+++_ViewStart.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\_viewstart.cshtml
+++.gitignore
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\.gitignore
+++appsettings.json
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\appsettings.json
+++appsettings.Development.json
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\appsettings.development.json
+++Program.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\program.cs
+++No service dependencies discovered
+++Analyzers
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:analyzers
+++Frameworks
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:frameworks
+++Packages
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:packages
+++launchSettings.json
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\properties\launchsettings.json
+++bootstrpSheet.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\bootstrab\bootstrpsheet.css
+++aldhabi-cufonfonts
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\fonts\aldhabi-cufonfonts\
+++BodoniModa_72pt-Regular.ttf
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\fonts\bodonimoda_72pt-regular.ttf
+++users
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\users\
+++10.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\10.png
+++1000.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\1000.png
+++10096781.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\10096781.png
+++10096939.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\10096939.png
+++12.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\12.png
+++123.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\123.png
+++14.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\14.png
+++16.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\16.png
+++17.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\17.png
+++1714079031551.jpg
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\1714079031551.jpg
+++18.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\18.png
+++20.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\20.png
+++21.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\21.png
+++3.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\3.png
+++30.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\30.png
+++31.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\31.png
+++3138367.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\3138367.png
+++32.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\32.png
+++33.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\33.png
+++34.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\34.png
+++344.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\344.png
+++38.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\38.png
+++39.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\39.png
+++4.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\4.png
+++40.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\40.png
+++41.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\41.png
+++45.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\45.png
+++46.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\46.png
+++47.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\47.png
+++48.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\48.png
+++49.jpg
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\49.jpg
+++5.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\5.png
+++50.jpg
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\50.jpg
+++51.jpg
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\51.jpg
+++52.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\52.png
+++53.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\53.png
+++54.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\54.png
+++55.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\55.png
+++56.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\56.png
+++57.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\57.png
+++58.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\58.png
+++59.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\59.png
+++61.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\61.png
+++62.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\62.png
+++63.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\63.png
+++66.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\66.png
+++67.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\67.png
+++7.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\7.png
+++70.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\70.png
+++71.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\71.png
+++72.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\72.png
+++8.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\8.png
+++8810446.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\8810446.png
+++9.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\9.png
+++ad.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\ad.png
+++add.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\add.png
+++arrow.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\arrow.png
+++Artboard.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\artboard.png
+++b1000.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\b1000.png
+++back.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\back.png
+++backin.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\backin.png
+++card_img.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\card_img.png
+++customer.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\customer.png
+++customer1.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\customer1.png
+++D1.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d1.png
+++D10.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d10.png
+++D11.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d11.png
+++D12.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d12.png
+++D13.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d13.png
+++D14.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d14.png
+++D15.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d15.png
+++D16.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d16.png
+++D2.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d2.png
+++D20.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d20.png
+++D3.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d3.png
+++D4.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d4.png
+++D5.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d5.png
+++D6.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d6.png
+++D7.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d7.png
+++D8.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d8.png
+++D9.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\d9.png
+++dharf.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\dharf.png
+++Drink1.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\drink1.png
+++Drink2.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\drink2.png
+++Drink3.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\drink3.png
+++Drink4.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\drink4.png
+++Drink5.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\drink5.png
+++Drink6.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\drink6.png
+++Drink7.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\drink7.png
+++Drink8.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\drink8.png
+++Drink9.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\drink9.png
+++Error.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\error.png
+++galeb.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\galeb.png
+++H1.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\h1.png
+++H2.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\h2.png
+++ii.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\ii.png
+++left-in.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\left-in.png
+++left-up.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\left-up.png
+++location.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\location.png
+++mokab11.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\mokab11.png
+++mokab7.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\mokab7.png
+++mokap10.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\mokap10.png
+++mokap12.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\mokap12.png
+++mokap8.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\mokap8.png
+++mokap9.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\mokap9.png
+++Pattern rec.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\pattern rec.png
+++Pattern.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\pattern.png
+++Product1.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\product1.png
+++Product2.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\product2.png
+++Product3.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\product3.png
+++Product4.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\product4.png
+++Product5.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\product5.png
+++Product6.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\product6.png
+++q.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\q.png
+++right-in.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\right-in.png
+++right-up.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\right-up.png
+++search.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\search.png
+++ssss.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\ssss.png
+++star.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\star.png
+++star2.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\star2.png
+++Sweet1.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\sweet1.png
+++Sweet2.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\sweet2.png
+++Sweet3.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\sweet3.png
+++Sweet4.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\sweet4.png
+++Sweet5.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\sweet5.png
+++ttt.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\ttt.png
+++ty.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\ty.png
+++Untitled-1.png
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\untitled-1.png
+++bootstrap
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\
+++jquery
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery\
+++jquery-validation
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery-validation\
+++jquery-validation-unobtrusive
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery-validation-unobtrusive\
+++DashboardViewModel.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\admin\dashboardviewmodel.cs
+++OrderDetailsViewModel.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\admin\orderdetailsviewmodel.cs
+++OrderItemDetailsViewModel.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\admin\orderitemdetailsviewmodel.cs
+++OrderListViewModel.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\admin\orderlistviewmodel.cs
+++OrderStatisticsViewModel.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\models\admin\orderstatisticsviewmodel.cs
+++EmailService.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\services\emailservice.cs
+++IEmailService.cs
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\services\iemailservice.cs
+++Cart.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\buying\cart.cshtml
+++CheckOut.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\buying\checkout.cshtml
+++OrderDetails.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\ordermangement\orderdetails.cshtml
+++Statistics.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\ordermangement\statistics.cshtml
+++DisplayProduct.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\productmangement\displayproduct.cshtml
+++Details.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\profile\details.cshtml
+++Edit.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\profile\edit.cshtml
+++_Layout.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\shared\_layout.cshtml
+++_Layout1.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\shared\_layout1.cshtml
+++_ValidationScriptsPartial.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\shared\_validationscriptspartial.cshtml
+++Error.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\shared\error.cshtml
+++MessagePackAnalyzer
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\.nuget\packages\messagepackanalyzer\2.1.152\analyzers\dotnet\messagepackanalyzer.dll
+++Microsoft.AspNetCore.Analyzers
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\program files\dotnet\sdk\6.0.428\sdks\microsoft.net.sdk.web\analyzers\cs\microsoft.aspnetcore.analyzers.dll
+++Microsoft.AspNetCore.App.Analyzers
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\program files\dotnet\packs\microsoft.aspnetcore.app.ref\6.0.36\analyzers\dotnet\cs\microsoft.aspnetcore.app.analyzers.dll
+++Microsoft.AspNetCore.App.CodeFixes
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\program files\dotnet\packs\microsoft.aspnetcore.app.ref\6.0.36\analyzers\dotnet\cs\microsoft.aspnetcore.app.codefixes.dll
+++Microsoft.AspNetCore.Components.Analyzers
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\program files\dotnet\sdk\6.0.428\sdks\microsoft.net.sdk.web\analyzers\cs\microsoft.aspnetcore.components.analyzers.dll
+++Microsoft.AspNetCore.Mvc.Analyzers
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\program files\dotnet\sdk\6.0.428\sdks\microsoft.net.sdk.web\analyzers\cs\microsoft.aspnetcore.mvc.analyzers.dll
+++Microsoft.AspNetCore.Razor.SourceGenerator.Tooling.Internal
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\program files\dotnet\sdk\6.0.428\sdks\microsoft.net.sdk.razor\source-generators\microsoft.aspnetcore.razor.sourcegenerator.tooling.internal.dll
+++Microsoft.CodeAnalysis.Analyzers
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\.nuget\packages\microsoft.codeanalysis.analyzers\3.3.2\analyzers\dotnet\cs\microsoft.codeanalysis.analyzers.dll
+++Microsoft.CodeAnalysis.CSharp.Analyzers
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\.nuget\packages\microsoft.codeanalysis.analyzers\3.3.2\analyzers\dotnet\cs\microsoft.codeanalysis.csharp.analyzers.dll
+++Microsoft.CodeAnalysis.CSharp.NetAnalyzers
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\program files\dotnet\sdk\6.0.428\sdks\microsoft.net.sdk\analyzers\microsoft.codeanalysis.csharp.netanalyzers.dll
+++Microsoft.CodeAnalysis.NetAnalyzers
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\program files\dotnet\sdk\6.0.428\sdks\microsoft.net.sdk\analyzers\microsoft.codeanalysis.netanalyzers.dll
+++Microsoft.EntityFrameworkCore.Analyzers
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\.nuget\packages\microsoft.entityframeworkcore.analyzers\6.0.36\analyzers\dotnet\cs\microsoft.entityframeworkcore.analyzers.dll
+++Microsoft.Extensions.Logging.Generators
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\.nuget\packages\microsoft.extensions.logging.abstractions\8.0.2\analyzers\dotnet\roslyn4.0\cs\microsoft.extensions.logging.generators.dll
+++Microsoft.NET.Sdk.Razor.SourceGenerators
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\program files\dotnet\sdk\6.0.428\sdks\microsoft.net.sdk.razor\source-generators\microsoft.net.sdk.razor.sourcegenerators.dll
+++System.Text.Json.SourceGeneration
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\program files\dotnet\packs\microsoft.netcore.app.ref\6.0.36\analyzers\dotnet\cs\system.text.json.sourcegeneration.dll
+++Microsoft.AspNetCore.App
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\microsoft.aspnetcore.app
+++Microsoft.NETCore.App
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\microsoft.netcore.app
+++Microsoft.EntityFrameworkCore.Sqlite (6.0.36)
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:>1499
+++Microsoft.EntityFrameworkCore.SqlServer (6.0.35)
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:>1497
+++Microsoft.EntityFrameworkCore.Tools (6.0.35)
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:>1500
+++Microsoft.VisualStudio.Web.CodeGeneration.Design (6.0.18)
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:>1501
+++Swashbuckle.AspNetCore (8.0.0)
+++aldhabi.ttf
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\fonts\aldhabi-cufonfonts\aldhabi.ttf
+++8f5d3a9b-2d47-4bfa-9f8b-c1e567d8a123.jpg
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\imges\users\8f5d3a9b-2d47-4bfa-9f8b-c1e567d8a123.jpg
+++dist
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery\dist\
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery-validation\dist\
+++LICENSE
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\license
+++LICENSE.txt
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery\license.txt
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery-validation-unobtrusive\license.txt
+++LICENSE.md
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery-validation\license.md
+++jquery.validate.unobtrusive.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.js
+++_Layout.cshtml.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\shared\_layout.cshtml.css
+++jquery.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery\dist\jquery.js
+++additional-methods.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery-validation\dist\additional-methods.js
+++jquery.validate.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+++jquery.validate.unobtrusive.min.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.min.js
+++bootstrap.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+++bootstrap-grid.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+++bootstrap-reboot.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+++bootstrap-utilities.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+++bootstrap.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+++jquery.min.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery\dist\jquery.min.js
+++additional-methods.min.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+++jquery.validate.min.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+++bootstrap.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+++bootstrap.min.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+++bootstrap.rtl.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+++bootstrap-grid.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+++bootstrap-grid.min.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+++bootstrap-grid.rtl.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+++bootstrap-reboot.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+++bootstrap-reboot.min.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+++bootstrap-reboot.rtl.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+++bootstrap-utilities.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+++bootstrap-utilities.min.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+++bootstrap-utilities.rtl.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+++bootstrap.bundle.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+++bootstrap.esm.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+++bootstrap.js.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+++bootstrap.min.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+++jquery.min.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\jquery\dist\jquery.min.map
+++bootstrap.min.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+++bootstrap.rtl.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+++bootstrap.rtl.min.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+++bootstrap-grid.min.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+++bootstrap-grid.rtl.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+++bootstrap-grid.rtl.min.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+++bootstrap-reboot.min.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+++bootstrap-reboot.rtl.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+++bootstrap-reboot.rtl.min.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+++bootstrap-utilities.min.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+++bootstrap-utilities.rtl.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+++bootstrap-utilities.rtl.min.css
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+++bootstrap.bundle.js.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+++bootstrap.bundle.min.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+++bootstrap.esm.js.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+++bootstrap.esm.min.js
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+++bootstrap.min.js.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+++bootstrap.rtl.min.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+++bootstrap-grid.rtl.min.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+++bootstrap-reboot.rtl.min.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+++bootstrap-utilities.rtl.min.css.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+++bootstrap.bundle.min.js.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+++bootstrap.esm.min.js.map
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+++SQL Server Database (ConnectionStrings:Myconnection)
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:>1520
+++SQL Server Database dependency with connectionId 'ConnectionStrings:Myconnection' is detected
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:>1521
+++Swashbuckle.AspNetCore (6.6.2)
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:>1524
+++ProductDetails.cshtml
+i:{6924106e-e4f5-4945-97ac-a6929281bda1}:c:\users\reem\desktop\new caffee system\caffesystem\happinescafe\views\products\productdetails.cshtml
+++Arabic Coffee.html
